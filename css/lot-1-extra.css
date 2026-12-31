@@ -1,0 +1,15 @@
+/* ==========================================================
+   LOT 1 ONLY - extra changes on top of css/lot.css
+   Lot 1 links this file AFTER lot.css, so these rules win.
+   To give another lot its own changes: copy this file, rename it
+   (for example lot-22-extra.css) and link it in that lot's HTML.
+   ========================================================== */
+.lot-brand {
+  margin: 0 0 1px;
+  padding: 1px;
+  border-radius: 4px;
+}
+
+summary {
+  padding: 10px 15px;
+}

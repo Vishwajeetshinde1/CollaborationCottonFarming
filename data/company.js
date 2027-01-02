@@ -6,10 +6,10 @@ const CCF_COMPANY = {
 
   // ----- HOME PAGE KEY FIGURES (these are samples - change to your real numbers) -----
   stats: [
-    { label: "Farmers connected",            value: 120,  suffix: "+" },
-    { label: "Acres under cultivation",      value: 850,  suffix: "+" },
-    { label: "Quintals of cotton processed", value: 2400, suffix: "+" },
-    { label: "Lots traced",                  value: 3 }
+    { label: "Farmers connected",            value: 20000,  suffix: "+" },
+    { label: "Acres under cultivation",      value: 8500,  suffix: "+" },
+    { label: "Quintals of cotton processed", value: 24000, suffix: "+" },
+    { label: "Lots traced",                  value: 120,  suffix: "+" }
   ],
 
   // ----- ANNOUNCEMENTS (home page). Add items like { title: "", text: "", date: "" } -----

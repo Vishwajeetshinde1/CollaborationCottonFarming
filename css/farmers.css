@@ -21,7 +21,6 @@
    18. HOME - FARM TO FABRIC TIMELINE
    19. LOT PAGE - FARMER CARDS
    20. LOT PAGE - COTTON QUALITY REPORT
-   21. NSL RED TEXT (which text is red)
    ========================================================== */
 
 /* ==========================================================
@@ -30,9 +29,9 @@
 :root {
   --ink: #06212e;
   --teal: #0b3d4f;
-  --accent: #DA202B;
-  --accent-dark: #A9141F;
-  --accent-light: #FF6B76;
+  --gold: #f5b83d;
+  --em: #22c58b;
+  --red: #DA202B;      /* NSL logo red: used ONLY as a solid background (menu highlight, main button, farmer count badge) */
   --mist: #f3f8f9;
   --line: #d8e6ea;
   --mut: #587080;
@@ -79,7 +78,7 @@ a {
   overflow: hidden;
   color: #fff;
   padding: 84px 0 112px;
-  background: radial-gradient(800px 420px at 90% -5%,#DA202B40,transparent),radial-gradient(600px 400px at 0 100%,#DA202B26,transparent),linear-gradient(160deg,var(--ink),var(--teal));
+  background: radial-gradient(800px 420px at 90% -5%,#22c58b40,transparent),radial-gradient(600px 400px at 0 100%,#f5b83d26,transparent),linear-gradient(160deg,var(--ink),var(--teal));
 }
 
 .hero:before {
@@ -175,12 +174,12 @@ h1 span {
   height: 26px;
   border-radius: 50%;
   background: var(--ink);
-  border: 3px solid var(--accent);
+  border: 3px solid var(--gold);
   animation: ring 3.6s calc(var(--i)*.8s + 3.5s) infinite;
 }
 
 .chain li:last-child:before {
-  background: var(--accent);
+  background: var(--gold);
 }
 
 .chain li:not(:last-child):after {
@@ -190,7 +189,7 @@ h1 span {
   top: 33px;
   width: 3px;
   height: calc(100% + 16px);
-  background: linear-gradient(var(--accent),#DA202B66);
+  background: linear-gradient(var(--gold),#f5b83d66);
   transform-origin: top;
   animation: draw .7s calc(var(--i)*.7s + 1s) both;
 }
@@ -217,11 +216,11 @@ h1 span {
 
 @keyframes ring {
   0% {
-    box-shadow: 0 0 0 0 #DA202Bcc;
+    box-shadow: 0 0 0 0 #f5b83dcc;
   }
   35%,
   100% {
-    box-shadow: 0 0 0 16px #DA202B00;
+    box-shadow: 0 0 0 16px #f5b83d00;
   }
 }
 
@@ -246,7 +245,7 @@ h1 span {
     top: -32px;
     width: calc(100% + 16px);
     height: 3px;
-    background: linear-gradient(90deg,var(--accent),#DA202B66);
+    background: linear-gradient(90deg,var(--gold),#f5b83d66);
     transform-origin: left;
     animation-name: dx;
   }
@@ -259,7 +258,7 @@ h1 span {
 
 .btn {
   display: inline-block;
-  background: var(--accent);
+  background: var(--red);
   color: #fff;
   font: 700 15px Manrope,sans-serif;
   padding: 13px 26px;
@@ -299,7 +298,7 @@ h1 span {
   display: block;
   height: 3px;
   width: 0;
-  background: var(--accent);
+  background: var(--gold);
   margin-bottom: 14px;
   border-radius: 3px;
   transition: width 1.2s .3s;
@@ -318,7 +317,7 @@ h1 span {
 
 .stats b[data-s]:after {
   content: attr(data-s);
-  color: var(--accent-light);
+  color: var(--gold);
 }
 
 /* ==========================================================
@@ -368,7 +367,7 @@ h2:after {
   height: 4px;
   border-radius: 4px;
   margin-top: 12px;
-  background: linear-gradient(90deg,var(--accent),var(--accent-dark));
+  background: linear-gradient(90deg,var(--gold),var(--em));
 }
 
 .lead {
@@ -419,7 +418,7 @@ h2:after {
   width: 46px;
   height: 46px;
   border-radius: 14px;
-  background: linear-gradient(135deg,var(--accent-dark),#0f8f9a);
+  background: linear-gradient(135deg,var(--em),#0f8f9a);
   display: grid;
   place-items: center;
   margin-bottom: 16px;
@@ -508,7 +507,7 @@ h2:after {
   width: 340px;
   height: 340px;
   border-radius: 50%;
-  background: radial-gradient(#DA202B55,transparent 70%);
+  background: radial-gradient(#22c58b55,transparent 70%);
   animation: float 9s ease-in-out infinite alternate;
 }
 
@@ -560,8 +559,8 @@ input {
 
 input:focus {
   outline: 0;
-  border-color: var(--accent-dark);
-  box-shadow: 0 0 0 4px #DA202B26;
+  border-color: var(--em);
+  box-shadow: 0 0 0 4px #22c58b26;
 }
 
 /* ==========================================================
@@ -570,7 +569,7 @@ input:focus {
 a:focus-visible,
 .btn:focus-visible,
 summary:focus-visible {
-  outline: 3px solid var(--accent);
+  outline: 3px solid var(--gold);
   outline-offset: 2px;
 }
 
@@ -606,7 +605,7 @@ summary:focus-visible {
 }
 
 .res .big b {
-  color: var(--accent-light);
+  color: var(--gold);
   font-size: 32px;
 }
 
@@ -623,7 +622,7 @@ summary:focus-visible {
 }
 
 .lot:hover {
-  border-color: var(--accent-dark);
+  border-color: var(--em);
 }
 
 /* ==========================================================
@@ -703,14 +702,14 @@ details[open] summary {
    ========================================================== */
 footer {
   background: linear-gradient(var(--ink),#041820);
-  border-top: 3px solid var(--accent);
+  border-top: 3px solid var(--gold);
   color: #b7cfda;
   padding: 44px 0;
   font-size: 14px;
 }
 
 footer h4 {
-  color: var(--accent-light);
+  color: var(--gold);
   margin-bottom: 6px;
 }
 
@@ -904,7 +903,7 @@ header.open nav a {
     left: 0;
     width: 0;
     border-radius: 99px;
-    background: var(--accent);
+    background: var(--red);
     opacity: 0;
     transition: left .4s cubic-bezier(.3,1.4,.5,1),width .4s,opacity .2s;
   }
@@ -921,7 +920,7 @@ header.open nav a {
     bottom: -1px;
     height: 3px;
     width: 100%;
-    background: linear-gradient(90deg,var(--accent),var(--accent-dark));
+    background: linear-gradient(90deg,var(--gold),var(--em));
     transform: scaleX(0);
     transform-origin: left;
     animation: prog linear both;
@@ -988,7 +987,7 @@ header.open nav a {
   pointer-events: none;
   opacity: 0;
   transition: opacity .3s;
-  background: radial-gradient(240px circle at var(--mx,50%) var(--my,0),#DA202B2e,transparent 65%);
+  background: radial-gradient(240px circle at var(--mx,50%) var(--my,0),#22c58b2e,transparent 65%);
 }
 
 .card:hover:before {
@@ -1046,7 +1045,7 @@ h2.rv.vis:after {
 }
 
 .path:after {
-  background: linear-gradient(var(--accent),var(--accent-dark));
+  background: linear-gradient(var(--gold),var(--em));
   bottom: auto;
   height: calc((100% - 16px)*var(--p,0));
 }
@@ -1079,9 +1078,9 @@ h2.rv.vis:after {
 }
 
 .path li.lit:before {
-  border-color: var(--accent-light);
-  background: var(--accent);
-  box-shadow: 0 0 0 8px #DA202B33;
+  border-color: var(--gold);
+  background: var(--gold);
+  box-shadow: 0 0 0 8px #f5b83d33;
 }
 
 .path b {
@@ -1251,7 +1250,7 @@ h2.rv.vis:after {
 .edit-note {
   margin: 20px 0;
   padding: 14px 16px;
-  border-left: 4px solid var(--accent);
+  border-left: 4px solid var(--gold);
   background: var(--mist);
   border-radius: 8px;
   color: var(--mut);
@@ -1355,7 +1354,7 @@ h2.rv.vis:after {
 
 .farmer-card:hover {
   transform: translateY(-3px);
-  border-color: var(--accent-dark);
+  border-color: var(--em);
   box-shadow: 0 14px 28px -20px #06212e99;
 }
 
@@ -1385,25 +1384,6 @@ h2.rv.vis:after {
     animation: none!important;
     transition: none!important;
   }
-}
-
-/* ==========================================================
-   NSL RED TEXT - which text uses the NSL Textiles logo red (#DA202B)
-   To change the colour: edit --accent at the top of this file.
-   To make some text normal again: delete its line here.
-   ========================================================== */
-h2,
-.card h3,
-.path b,
-.farmer-card h3,
-.quality-report h3 {
-  color: var(--accent);
-}
-
-/* on dark strips the red is lighter so it stays easy to read */
-.band h2,
-.farmer-banner h2 {
-  color: var(--accent-light);
 }
 
 /* ==========================================================
